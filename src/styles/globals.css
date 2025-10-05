@@ -1,0 +1,119 @@
+/* styles/globals.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: linear-gradient(
+    to right top,
+    #134451,
+    #135b6e,
+    #10728d,
+    #0b8bad,
+    #04a4cf,
+    #2eb3de,
+    #45c2ed,
+    #59d2fd,
+    #78dafc,
+    #93e2fc,
+    #aceafc,
+    #c3f1fd
+  );
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: white;
+  font-size: 4rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  animation: bounceIn 1s ease-out, pulse 2s infinite ease-in-out 1s;
+}
+
+/* Bounce In Animation */
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Pulse Animation (after bounce) */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.bubble {
+  position: absolute;
+  bottom: -100px; /* start below the screen */
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.6);
+  animation: floatUp 6s linear infinite;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-120vh); /* move up out of view */
+    opacity: 0;
+  }
+}
+/* styles/globals.css */
+
+/* Add this at the bottom of your file */
+
+.pop {
+  animation: pop 0.3s forwards;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0);
+    opacity: 0;
+  }
+}
+.poison {
+  background-color: rgba(0, 255, 0, 0.1); /* subtle green tint */
+  animation: floatUp 6s linear infinite, grow 6s ease-in-out infinite;
+}
+
+@keyframes grow {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.4);
+  }
+}
+
+
